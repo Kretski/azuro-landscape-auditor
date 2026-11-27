@@ -31,7 +31,8 @@ They have DIFFERENT evidential status, and the UI says so:
        which itself changes with rho) and placed its samples at the
        theoretical radius, so it did not test the formula independently.
        With an absolute tolerance the same computation gives exactly -0.5.
-       An independent measurement is planned. Ignores long-only/box constraints and unequal
+       The scaling is a geometric fact for a fixed absolute tolerance, not
+       an empirical finding. Ignores long-only/box constraints and unequal
        variances. Treat it as qualitative: the region widens without bound
        as rho -> 1.
 
@@ -200,7 +201,8 @@ def check_correlation(rho):
     exponent of about &minus;0.83 rather than &minus;0.5; it used a relative tolerance (scaled by the
     optimal objective value, which changes with &rho;) and placed its samples at the theoretical radius,
     so it did not test the formula independently. With an absolute tolerance the same computation gives
-    exactly &minus;0.5. An independent measurement is planned. Assumes unconstrained weights
+    exactly &minus;0.5. The scaling is a geometric fact for a fixed absolute tolerance, not an empirical
+    finding. Assumes unconstrained weights
     (no long-only/box limits) and equal variances. The band edges (0.5, 0.8) are illustrative conventions.
     </p>
     """
