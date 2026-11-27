@@ -275,14 +275,14 @@ with gr.Blocks(title="AZURO — Pre-Solve Checks", **_BLOCKS_KW) as demo:
     <p style="font-size:13px; color:#6b6a5f; line-height:1.6; margin-top:16px;">
     Status: the penalty rule of thumb comes from one small synthetic test family and one local-search
     solver; the correlation statement is a derivation. Neither is a general validated law. The
-    post-solve audit (P(q) degeneracy, Entry&rarr;x* gap) works on your own solver output and is
-    described in the concept note below. A topological-symmetry mechanism that we tested was not
-    supported by the evidence and is not used here. Note: the LOW / INTERMEDIATE / HIGH labels in
-    the concept note were derived against an unconstrained random null; for constrained (K-of-N)
-    problems they are being recalibrated.
+    post-solve audit (number of distinct near-optimal states, their spin overlap P(q), and a check of
+    whether that estimate is complete) works on your own solver output and is described in the
+    corrected version (v3) below. It describes near-optimal degeneracy; it is not a predictor of
+    difficulty and is not validated on quantum hardware. A topological-symmetry mechanism that we
+    tested was not supported by the evidence and is not used here.
     <br><br>
-    Concept note: <a href="https://doi.org/10.5281/zenodo.22738805" target="_blank">
-    doi.org/10.5281/zenodo.22738805</a><br>
+    Corrected version (v3): <a href="https://doi.org/10.5281/zenodo.23600559" target="_blank">
+    doi.org/10.5281/zenodo.23600559</a><br>
     Contact: Dimitar Kretski &middot; ORCID 0000-0001-5108-2243
     </p>
     """)
