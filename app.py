@@ -25,10 +25,13 @@ They have DIFFERENT evidential status, and the UI says so:
        risk Hessian restricted to sum-preserving reallocations has
        curvature proportional to (1 - rho). For a FIXED ABSOLUTE tolerance
        the near-optimal region therefore has radius ~ 1/sqrt(1 - rho).
-       This is geometry of a quadratic form. In our own synthetic
-       sweep the fitted exponent was about -0.83 rather than -0.5; one
-       possible reason is the tolerance definition (relative instead of
-       absolute), which we have not tested. Ignores long-only/box constraints and unequal
+       This is geometry of a quadratic form. An earlier synthetic check
+       reported an exponent of about -0.83 rather than -0.5. On inspection
+       it used a relative tolerance (scaled by the optimal objective value,
+       which itself changes with rho) and placed its samples at the
+       theoretical radius, so it did not test the formula independently.
+       With an absolute tolerance the same computation gives exactly -0.5.
+       An independent measurement is planned. Ignores long-only/box constraints and unequal
        variances. Treat it as qualitative: the region widens without bound
        as rho -> 1.
 
@@ -193,9 +196,11 @@ def check_correlation(rho):
     <p style="font-size:12px; color:#6b6a5f; margin-top:10px;">
     Derived, not measured: for equal-variance, equicorrelated assets the risk curvature along
     sum-preserving reallocations is proportional to (1&minus;&rho;), so for a fixed absolute tolerance the
-    near-optimal radius scales as 1/&radic;(1&minus;&rho;). In our own synthetic sweep the fitted
-    exponent was about &minus;0.83 rather than &minus;0.5; one possible reason is the tolerance
-    definition (relative instead of absolute), which we have not tested. Assumes unconstrained weights
+    near-optimal radius scales as 1/&radic;(1&minus;&rho;). An earlier synthetic check reported an
+    exponent of about &minus;0.83 rather than &minus;0.5; it used a relative tolerance (scaled by the
+    optimal objective value, which changes with &rho;) and placed its samples at the theoretical radius,
+    so it did not test the formula independently. With an absolute tolerance the same computation gives
+    exactly &minus;0.5. An independent measurement is planned. Assumes unconstrained weights
     (no long-only/box limits) and equal variances. The band edges (0.5, 0.8) are illustrative conventions.
     </p>
     """
